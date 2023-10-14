@@ -1,5 +1,3 @@
-# Contribution Guideline
-
 A collaborative work on these lecture notes is an experiment, and therefore at the moment it is not clear how exactly the workflow should look like. Please treat information on this wiki page as a guideline rather than strict rules.
 
 ## How to Contribute?
