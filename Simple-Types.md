@@ -1,0 +1,1 @@
+Here, there is a space for some loose ideas on Simple Types Chapter.
