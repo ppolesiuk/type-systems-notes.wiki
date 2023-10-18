@@ -2,7 +2,7 @@ A collaborative work on these lecture notes is an experiment, and therefore at t
 
 ## How to Contribute?
 
-We work together on the `.tex` document using more-less the same methodology as in most community driven open-source projects. Just fork the repository, make local changes, and then send a pull-request. You can also contribute to [this wiki](Home), or share your ideas in [discussions](https://github.com/ppolesiuk/type-systems-notes/discussions).
+We work together on the `.tex` document using more or less the same methodology as in most community driven open-source projects. Just fork the repository, make local changes, and then send a pull-request. You can also contribute to [this wiki](Home), or share your ideas in [discussions](https://github.com/ppolesiuk/type-systems-notes/discussions).
 
 ## Working on a Chapter
 
