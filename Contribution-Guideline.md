@@ -10,7 +10,7 @@ For each chapter we have a separate `.tex` file. This file together with an init
 
 1. adding the technical material,
 2. writing some prose that elaborates on the ideas and technicalities,
-3. an infinite loop of corrections.
+3. an infinite loop of improvements.
 
 ### Adding Technical Material
 
@@ -37,7 +37,7 @@ As our ultimate goal is to create a math textbook with a beautiful narration and
 - At this phase, we also want to progress rapidly. If you have something, just send a pull-request.
 - If you have some half-baked description that you don't want to push into the repository, you can place it on a [wiki](Home) page related to the corresponding chapter.
 
-### Infinite Loop of Corrections
+### Infinite Loop of Improvements
 
 When everything in a chapter is already typed, it does not mean that the chapter is done. There are always typos, grammar errors, the narration flow is not perfect, some descriptions are not clear, redundant or just too boring. The guideline for this phase is the following.
 
